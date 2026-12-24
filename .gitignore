@@ -1,0 +1,7 @@
+.env
+.env.txt
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+qrcodes/*.png
